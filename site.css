@@ -934,6 +934,27 @@ main>section:first-child[data-theme="dark"] figure img {
   text-decoration: underline;
 }
 
+/* Site Haritası Bağlantı Listeleri */
+
+[data-sitemap] ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+[data-sitemap] li a {
+  display: block;
+  padding: 6px 0;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+[data-sitemap] li a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
 /* Numaralı Sistem Akışı (<ol>) */
 
 main>section ol {
