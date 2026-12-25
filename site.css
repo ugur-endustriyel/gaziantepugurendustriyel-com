@@ -1820,7 +1820,7 @@ footer>.wrap:last-child {
   [data-grid="2"],
   main>section ol,
   main>section:has(dl) .wrap {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   [data-grid="4"],
@@ -1957,8 +1957,18 @@ footer>.wrap:last-child {
     font-size: 12.5px;
   }
 
+  #teklif form,
   #teklif form>div {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #teklif form small {
+    overflow-wrap: anywhere;
+  }
+
+  main>section:has(dl) aside .btn {
+    padding-block: 8px;
+    white-space: normal;
   }
 
   #teklif form>div>div {
