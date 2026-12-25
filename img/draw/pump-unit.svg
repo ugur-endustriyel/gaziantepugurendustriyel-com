@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320">
+<defs>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f1f5f9"/>
+    <stop offset="45%" stop-color="#cbd5e1"/>
+    <stop offset="100%" stop-color="#94a3b8"/>
+  </linearGradient>
+  <linearGradient id="navyBody" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b6cb0"/>
+    <stop offset="50%" stop-color="#143c6b"/>
+    <stop offset="100%" stop-color="#0a213d"/>
+  </linearGradient>
+  <linearGradient id="darkMetal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#475569"/>
+    <stop offset="100%" stop-color="#1e293b"/>
+  </linearGradient>
+  <linearGradient id="accentBlue" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#3b82c4"/>
+    <stop offset="100%" stop-color="#1f5f9d"/>
+  </linearGradient>
+</defs>
+
+  <rect x="86" y="116" width="180" height="126" rx="16" fill="url(#navyBody)" stroke="#091f3a" stroke-width="3"/>
+  <g stroke="#081a30" stroke-width="4" opacity="0.5">
+    <line x1="104" y1="138" x2="248" y2="138"/><line x1="104" y1="158" x2="248" y2="158"/>
+    <line x1="104" y1="178" x2="248" y2="178"/><line x1="104" y1="198" x2="248" y2="198"/>
+  </g>
+  <rect x="266" y="148" width="44" height="62" fill="url(#darkMetal)" stroke="#091f3a" stroke-width="2.5"/>
+  <circle cx="366" cy="176" r="76" fill="url(#steel)" stroke="#334155" stroke-width="3.5"/>
+  <circle cx="366" cy="176" r="46" fill="url(#navyBody)" stroke="#091f3a" stroke-width="2.5"/>
+  <circle cx="366" cy="176" r="18" fill="url(#steel)"/>
+  <rect x="342" y="54" width="48" height="50" rx="4" fill="url(#steel)" stroke="#334155" stroke-width="3"/>
+  <rect x="330" y="42" width="72" height="16" rx="4" fill="url(#darkMetal)"/>
+  <rect x="424" y="152" width="48" height="48" rx="4" fill="url(#steel)" stroke="#334155" stroke-width="3"/>
+  <rect x="466" y="140" width="16" height="72" rx="4" fill="url(#darkMetal)"/>
+  <rect x="98" y="256" width="320" height="16" rx="4" fill="#334155"/>
+
+</svg>

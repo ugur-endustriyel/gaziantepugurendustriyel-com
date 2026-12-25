@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="rgba(148,197,248,0.18)"/>
+  </pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0a213d"/>
+    <stop offset="100%" stop-color="#10365f"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#153c69"/>
+    <stop offset="100%" stop-color="#0b2340"/>
+  </linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f1f5f9"/>
+    <stop offset="45%" stop-color="#cbd5e1"/>
+    <stop offset="100%" stop-color="#64748b"/>
+  </linearGradient>
+  <linearGradient id="steelH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#e2e8f0"/>
+    <stop offset="50%" stop-color="#94a3b8"/>
+    <stop offset="100%" stop-color="#cbd5e1"/>
+  </linearGradient>
+  <linearGradient id="blueUnit" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3b82c4"/>
+    <stop offset="55%" stop-color="#1d5b9c"/>
+    <stop offset="100%" stop-color="#103866"/>
+  </linearGradient>
+  <linearGradient id="heat" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#fb923c"/>
+    <stop offset="50%" stop-color="#f97316"/>
+    <stop offset="100%" stop-color="#fdba74"/>
+  </linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#0284c7" stop-opacity="0.35"/>
+  </linearGradient>
+  <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#7dd3fc"/>
+  </marker>
+  <marker id="arrowWarm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#fb923c"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="640" height="340" rx="18" fill="url(#bg)"/>
+  <rect x="14" y="14" width="612" height="312" rx="14" fill="url(#grid)" stroke="rgba(147,197,253,0.22)" stroke-width="1"/>
+  <rect x="28" y="24" width="196" height="22" rx="11" fill="rgba(56,189,248,0.14)" stroke="rgba(125,211,252,0.35)" stroke-width="1"/>
+  <circle cx="42" cy="35" r="3.5" fill="#38bdf8"/>
+  <text x="53" y="39" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#bae6fd">HAVA DEBİSİ &amp; KANAL AKIŞI</text>
+
+  <!-- Intake Air Flow Lines -->
+  <path d="M44 128 H154" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrowBlue)"/>
+  <path d="M44 162 H154" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrowBlue)"/>
+  <path d="M44 196 H154" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrowBlue)"/>
+  <!-- Filter / Grille -->
+  <rect x="160" y="106" width="16" height="112" rx="4" fill="url(#steel)" stroke="#334155" stroke-width="1.5"/>
+  <!-- Centrifugal Fan / Blower Housing -->
+  <circle cx="272" cy="162" r="76" fill="url(#panel)" stroke="#7dd3fc" stroke-width="2.4"/>
+  <circle cx="272" cy="162" r="58" fill="rgba(56,189,248,0.12)" stroke="rgba(147,197,253,0.45)" stroke-width="1.4"/>
+  <!-- Impeller Blades -->
+  <g fill="url(#steel)" stroke="#0f294a" stroke-width="1.5">
+    <path d="M272 162 C254 128 270 104 290 108 C302 112 292 140 272 162 Z"/>
+    <path d="M272 162 C306 144 330 160 326 180 C322 192 294 182 272 162 Z"/>
+    <path d="M272 162 C290 196 274 220 254 216 C242 212 252 184 272 162 Z"/>
+    <path d="M272 162 C238 180 214 164 218 144 C222 132 250 142 272 162 Z"/>
+  </g>
+  <circle cx="272" cy="162" r="16" fill="url(#blueUnit)" stroke="#dbeafe" stroke-width="2"/>
+  <circle cx="272" cy="162" r="5" fill="#e2e8f0"/>
+  <!-- Discharge Duct -->
+  <rect x="348" y="122" width="244" height="80" rx="10" fill="url(#panel)" stroke="#60a5fa" stroke-width="2"/>
+  <!-- Flange ring in duct -->
+  <rect x="444" y="114" width="12" height="96" rx="3" fill="url(#steel)" stroke="#334155" stroke-width="1.2"/>
+  <!-- Pressurized Air Arrows inside Duct -->
+  <path d="M372 146 H430" fill="none" stroke="#38bdf8" stroke-width="3.2" marker-end="url(#arrowBlue)"/>
+  <path d="M372 178 H430" fill="none" stroke="#38bdf8" stroke-width="3.2" marker-end="url(#arrowBlue)"/>
+  <path d="M474 162 H566" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrowBlue)"/>
+  <!-- Labels -->
+  <text x="104" y="264" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Emiş &amp; Filtre</text>
+  <text x="272" y="264" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Fan / Blower &amp; Balans</text>
+  <text x="470" y="264" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Basınçlı Kanal Hattı</text>
+
+  <line x1="28" y1="286" x2="612" y2="286" stroke="rgba(147,197,253,0.16)" stroke-width="1"/>
+  <line x1="36" y1="304" x2="58" y2="304" stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="6 5"/><text x="66" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#9fb9d6">Emiş Hava Akımı</text><line x1="190.0" y1="304" x2="212.0" y2="304" stroke="#38bdf8" stroke-width="2.5"/><text x="220.0" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#9fb9d6">Basınçlı Kanal Tahliyesi</text>
+</svg>

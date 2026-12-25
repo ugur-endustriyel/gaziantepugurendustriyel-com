@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320">
+<defs>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f1f5f9"/>
+    <stop offset="45%" stop-color="#cbd5e1"/>
+    <stop offset="100%" stop-color="#94a3b8"/>
+  </linearGradient>
+  <linearGradient id="navyBody" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b6cb0"/>
+    <stop offset="50%" stop-color="#143c6b"/>
+    <stop offset="100%" stop-color="#0a213d"/>
+  </linearGradient>
+  <linearGradient id="darkMetal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#475569"/>
+    <stop offset="100%" stop-color="#1e293b"/>
+  </linearGradient>
+  <linearGradient id="accentBlue" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#3b82c4"/>
+    <stop offset="100%" stop-color="#1f5f9d"/>
+  </linearGradient>
+</defs>
+
+  <rect x="90" y="210" width="360" height="24" rx="6" fill="url(#steel)" stroke="#334155" stroke-width="3"/>
+  <rect x="140" y="96" width="92" height="114" rx="12" fill="url(#navyBody)" stroke="#091f3a" stroke-width="3"/>
+  <rect x="308" y="96" width="92" height="114" rx="12" fill="url(#navyBody)" stroke="#091f3a" stroke-width="3"/>
+  <circle cx="270" cy="118" r="32" fill="#f8fafc" stroke="#1f5f9d" stroke-width="3.5"/>
+  <line x1="270" y1="118" x2="288" y2="104" stroke="#0c2747" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="270" y1="150" x2="270" y2="210" stroke="#475569" stroke-width="10"/>
+  <rect x="86" y="246" width="368" height="16" rx="4" fill="#334155"/>
+
+</svg>

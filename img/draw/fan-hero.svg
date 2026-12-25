@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320">
+<defs>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f1f5f9"/>
+    <stop offset="45%" stop-color="#cbd5e1"/>
+    <stop offset="100%" stop-color="#94a3b8"/>
+  </linearGradient>
+  <linearGradient id="navyBody" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b6cb0"/>
+    <stop offset="50%" stop-color="#143c6b"/>
+    <stop offset="100%" stop-color="#0a213d"/>
+  </linearGradient>
+  <linearGradient id="darkMetal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#475569"/>
+    <stop offset="100%" stop-color="#1e293b"/>
+  </linearGradient>
+  <linearGradient id="accentBlue" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#3b82c4"/>
+    <stop offset="100%" stop-color="#1f5f9d"/>
+  </linearGradient>
+</defs>
+
+  <circle cx="270" cy="160" r="112" fill="url(#navyBody)" stroke="#091f3a" stroke-width="4"/>
+  <circle cx="270" cy="160" r="92" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <g fill="url(#accentBlue)" stroke="#0c2747" stroke-width="2">
+    <path d="M270 160 C248 118 268 78 294 82 C312 86 298 130 270 160 Z"/>
+    <path d="M270 160 C312 138 352 158 348 184 C344 202 300 188 270 160 Z"/>
+    <path d="M270 160 C292 202 272 242 246 238 C228 234 242 190 270 160 Z"/>
+    <path d="M270 160 C228 182 188 162 192 136 C196 118 240 132 270 160 Z"/>
+  </g>
+  <circle cx="270" cy="160" r="24" fill="url(#darkMetal)" stroke="#091f3a" stroke-width="3"/>
+  <circle cx="270" cy="160" r="9" fill="#cbd5e1"/>
+
+</svg>

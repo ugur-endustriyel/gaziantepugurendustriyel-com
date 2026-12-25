@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="rgba(148,197,248,0.18)"/>
+  </pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0a213d"/>
+    <stop offset="100%" stop-color="#10365f"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#153c69"/>
+    <stop offset="100%" stop-color="#0b2340"/>
+  </linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f1f5f9"/>
+    <stop offset="45%" stop-color="#cbd5e1"/>
+    <stop offset="100%" stop-color="#64748b"/>
+  </linearGradient>
+  <linearGradient id="steelH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#e2e8f0"/>
+    <stop offset="50%" stop-color="#94a3b8"/>
+    <stop offset="100%" stop-color="#cbd5e1"/>
+  </linearGradient>
+  <linearGradient id="blueUnit" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3b82c4"/>
+    <stop offset="55%" stop-color="#1d5b9c"/>
+    <stop offset="100%" stop-color="#103866"/>
+  </linearGradient>
+  <linearGradient id="heat" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#fb923c"/>
+    <stop offset="50%" stop-color="#f97316"/>
+    <stop offset="100%" stop-color="#fdba74"/>
+  </linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#0284c7" stop-opacity="0.35"/>
+  </linearGradient>
+  <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#7dd3fc"/>
+  </marker>
+  <marker id="arrowWarm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#fb923c"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="640" height="340" rx="18" fill="url(#bg)"/>
+  <rect x="14" y="14" width="612" height="312" rx="14" fill="url(#grid)" stroke="rgba(147,197,253,0.22)" stroke-width="1"/>
+  <rect x="28" y="24" width="194" height="22" rx="11" fill="rgba(56,189,248,0.14)" stroke="rgba(125,211,252,0.35)" stroke-width="1"/>
+  <circle cx="42" cy="35" r="3.5" fill="#38bdf8"/>
+  <text x="53" y="39" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#bae6fd">TERMAL KONTROL DÖNGÜSÜ</text>
+
+  <!-- Heated Chamber / Vessel -->
+  <rect x="52" y="102" width="212" height="136" rx="16" fill="url(#panel)" stroke="#60a5fa" stroke-width="1.8"/>
+  <rect x="64" y="114" width="188" height="112" rx="10" fill="rgba(251,146,60,0.08)" stroke="rgba(251,146,60,0.3)" stroke-width="1"/>
+  <!-- Flange on right side of chamber -->
+  <rect x="256" y="118" width="16" height="104" rx="4" fill="url(#steel)" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="264" cy="128" r="2.5" fill="#1e293b"/><circle cx="264" cy="212" r="2.5" fill="#1e293b"/>
+  <!-- Tubular Heater Loops inside -->
+  <path d="M256 144 H96 C84 144 84 162 96 162 H256" fill="none" stroke="url(#heat)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M256 178 H96 C84 178 84 196 96 196 H256" fill="none" stroke="url(#heat)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Terminal box on flange -->
+  <rect x="272" y="146" width="28" height="48" rx="5" fill="url(#steel)" stroke="#334155" stroke-width="1.5"/>
+  <!-- Thermocouple Head mounted on top -->
+  <rect x="148" y="64" width="24" height="30" rx="5" fill="url(#steel)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="155" y="94" width="10" height="40" rx="2" fill="#e2e8f0" stroke="#475569" stroke-width="1"/>
+  <circle cx="160" cy="76" r="6" fill="#0f294a" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Sensor Signal Line (dashed blue) -->
+  <path d="M172 78 H382 V110" fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowBlue)"/>
+  <!-- Heater Power Line (solid warm) -->
+  <path d="M300 170 H382" fill="none" stroke="#fb923c" stroke-width="3" marker-end="url(#arrowWarm)"/>
+  <!-- PID Temperature Controller -->
+  <rect x="386" y="96" width="202" height="148" rx="14" fill="url(#panel)" stroke="#60a5fa" stroke-width="2"/>
+  <rect x="404" y="114" width="166" height="66" rx="8" fill="#07182d" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="416" y="138" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#93c5fd">PV</text>
+  <text x="556" y="143" text-anchor="end" font-family="monospace" font-size="24" font-weight="700" fill="#7dd3fc">185.0°C</text>
+  <text x="416" y="166" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#fdba74">SV</text>
+  <text x="556" y="169" text-anchor="end" font-family="monospace" font-size="18" font-weight="700" fill="#fb923c">185.0°C</text>
+  <!-- Controller buttons &amp; LEDs -->
+  <circle cx="416" cy="204" r="5" fill="#22c55e"/><text x="427" y="208" font-family="Inter,Arial,sans-serif" font-size="10" fill="#cbd5e1">OUT</text>
+  <rect x="468" y="194" width="26" height="20" rx="4" fill="#1e4d82" stroke="#60a5fa" stroke-width="1"/>
+  <rect x="502" y="194" width="26" height="20" rx="4" fill="#1e4d82" stroke="#60a5fa" stroke-width="1"/>
+  <rect x="536" y="194" width="34" height="20" rx="4" fill="#2563eb"/>
+  <text x="553" y="208" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.5" font-weight="700" fill="#fff">SET</text>
+  <!-- Labels -->
+  <text x="158" y="264" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e2e8f0">Rezistans &amp; Termokupl</text>
+  <text x="487" y="264" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e2e8f0">PID Sıcaklık Kontrolü</text>
+
+  <line x1="28" y1="286" x2="612" y2="286" stroke="rgba(147,197,253,0.16)" stroke-width="1"/>
+  <line x1="36" y1="304" x2="58" y2="304" stroke="#fb923c" stroke-width="2.5"/><text x="66" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#9fb9d6">Isıtma Güç Hattı</text><line x1="196.8" y1="304" x2="218.8" y2="304" stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="5 4"/><text x="226.8" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#9fb9d6">Sensör Sinyal Hattı</text>
+</svg>

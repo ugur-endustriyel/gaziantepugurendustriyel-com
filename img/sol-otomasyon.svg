@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="rgba(148,197,248,0.18)"/>
+  </pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0a213d"/>
+    <stop offset="100%" stop-color="#10365f"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#153c69"/>
+    <stop offset="100%" stop-color="#0b2340"/>
+  </linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f1f5f9"/>
+    <stop offset="45%" stop-color="#cbd5e1"/>
+    <stop offset="100%" stop-color="#64748b"/>
+  </linearGradient>
+  <linearGradient id="steelH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#e2e8f0"/>
+    <stop offset="50%" stop-color="#94a3b8"/>
+    <stop offset="100%" stop-color="#cbd5e1"/>
+  </linearGradient>
+  <linearGradient id="blueUnit" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3b82c4"/>
+    <stop offset="55%" stop-color="#1d5b9c"/>
+    <stop offset="100%" stop-color="#103866"/>
+  </linearGradient>
+  <linearGradient id="heat" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#fb923c"/>
+    <stop offset="50%" stop-color="#f97316"/>
+    <stop offset="100%" stop-color="#fdba74"/>
+  </linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#0284c7" stop-opacity="0.35"/>
+  </linearGradient>
+  <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#7dd3fc"/>
+  </marker>
+  <marker id="arrowWarm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#fb923c"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="640" height="340" rx="18" fill="url(#bg)"/>
+  <rect x="14" y="14" width="612" height="312" rx="14" fill="url(#grid)" stroke="rgba(147,197,253,0.22)" stroke-width="1"/>
+  <rect x="28" y="24" width="242" height="22" rx="11" fill="rgba(56,189,248,0.14)" stroke="rgba(125,211,252,0.35)" stroke-width="1"/>
+  <circle cx="42" cy="35" r="3.5" fill="#38bdf8"/>
+  <text x="53" y="39" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#bae6fd">SENSÖR → PANO → SÜRÜCÜ MİMARİSİ</text>
+
+  <!-- Field Sensors Column -->
+  <rect x="44" y="92" width="128" height="62" rx="12" fill="url(#panel)" stroke="#60a5fa" stroke-width="1.6"/>
+  <circle cx="72" cy="123" r="14" fill="url(#steel)" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="72" cy="123" r="5" fill="#2563eb"/>
+  <text x="96" y="119" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Basınç</text>
+  <text x="96" y="135" font-family="Inter,Arial,sans-serif" font-size="10.5" fill="#93c5fd">4–20 mA</text>
+
+  <rect x="44" y="172" width="128" height="62" rx="12" fill="url(#panel)" stroke="#60a5fa" stroke-width="1.6"/>
+  <rect x="58" y="193" width="28" height="20" rx="4" fill="url(#steel)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="54" y="196" width="6" height="14" rx="2" fill="#38bdf8"/>
+  <text x="96" y="199" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0">Algılama</text>
+  <text x="96" y="215" font-family="Inter,Arial,sans-serif" font-size="10.5" fill="#93c5fd">M12 PNP</text>
+
+  <!-- Signal lines to cabinet -->
+  <path d="M172 123 H226" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#arrowBlue)"/>
+  <path d="M172 203 H226" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#arrowBlue)"/>
+
+  <!-- Central Control Cabinet -->
+  <rect x="230" y="72" width="194" height="176" rx="14" fill="url(#panel)" stroke="#7dd3fc" stroke-width="2"/>
+  <!-- DIN Rail Switchgear top row -->
+  <rect x="246" y="88" width="162" height="58" rx="8" fill="#07182d" stroke="rgba(125,211,252,0.35)" stroke-width="1.2"/>
+  <rect x="256" y="98" width="24" height="38" rx="3" fill="url(#steel)"/><rect x="260" y="112" width="16" height="8" rx="1" fill="#2563eb"/>
+  <rect x="286" y="98" width="24" height="38" rx="3" fill="url(#steel)"/><rect x="290" y="112" width="16" height="8" rx="1" fill="#2563eb"/>
+  <rect x="316" y="98" width="24" height="38" rx="3" fill="url(#steel)"/><rect x="320" y="112" width="16" height="8" rx="1" fill="#fb923c"/>
+  <rect x="348" y="98" width="50" height="38" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1"/>
+  <text x="373" y="121" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#7dd3fc">24V DC</text>
+
+  <!-- VFD &amp; Controller bottom row -->
+  <rect x="246" y="158" width="92" height="74" rx="8" fill="#07182d" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="292" y="186" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#7dd3fc">50.0 Hz</text>
+  <circle cx="268" cy="212" r="5" fill="#22c55e"/><circle cx="288" cy="212" r="5" fill="#ef4444"/>
+  <rect x="304" y="206" width="22" height="12" rx="3" fill="#2563eb"/>
+
+  <rect x="348" y="158" width="60" height="74" rx="8" fill="#1e3a5f" stroke="#fb923c" stroke-width="1.4"/>
+  <text x="378" y="191" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#fed7aa">TRAFO</text>
+  <text x="378" y="209" text-anchor="middle" font-family="monospace" font-size="10" fill="#cbd5e1">230/24V</text>
+
+  <!-- Power line to field actuator -->
+  <path d="M424 164 H478" fill="none" stroke="#fb923c" stroke-width="3" marker-end="url(#arrowWarm)"/>
+
+  <!-- Output Motor / Actuator -->
+  <rect x="482" y="106" width="114" height="114" rx="14" fill="url(#blueUnit)" stroke="#bae6fd" stroke-width="1.8"/>
+  <circle cx="539" cy="154" r="24" fill="rgba(7,24,45,0.45)" stroke="#bae6fd" stroke-width="2"/>
+  <path d="M527 154 H551 M543 146 L552 154 L543 162" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="539" y="202" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#eff6ff">Saha Tahriki</text>
+
+  <!-- Labels -->
+  <text x="108" y="264" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Saha Sensörleri</text>
+  <text x="327" y="264" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Şalt • Sürücü • Trafo</text>
+  <text x="539" y="264" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Kontrollü Çıkış</text>
+
+  <line x1="28" y1="286" x2="612" y2="286" stroke="rgba(147,197,253,0.16)" stroke-width="1"/>
+  <line x1="36" y1="304" x2="58" y2="304" stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="5 4"/><text x="66" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#9fb9d6">Sensör / Kontrol Sinyali</text><line x1="251.2" y1="304" x2="273.2" y2="304" stroke="#fb923c" stroke-width="2.5"/><text x="281.2" y="308" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" fill="#9fb9d6">Güç &amp; Tahrik Çıkışı</text>
+</svg>
