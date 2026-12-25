@@ -1554,12 +1554,14 @@ footer {
 
 footer>.wrap:first-child {
   display: grid;
-  grid-template-columns: 1.55fr 0.85fr 1.2fr 1fr;
+  grid-template-columns: minmax(0, 390px) auto auto auto;
+  justify-content: space-between;
   gap: 36px;
 }
 
-footer>.wrap:first-child>div:last-child {
-  justify-self: end;
+footer>.wrap:first-child>div:first-child {
+  padding-right: 28px;
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 footer>.wrap:first-child>div:first-child strong {
@@ -1676,8 +1678,9 @@ footer>.wrap:last-child {
     gap: 28px;
   }
 
-  footer>.wrap:first-child>div:last-child {
-    justify-self: start;
+  footer>.wrap:first-child>div:first-child {
+    padding-right: 0;
+    border-right: 0;
   }
 }
 
@@ -1950,10 +1953,6 @@ footer>.wrap:last-child {
 
   footer>.wrap:first-child>div:first-child p {
     margin-inline: auto;
-  }
-
-  footer>.wrap:first-child>div:last-child {
-    justify-self: center;
   }
 
   footer>.wrap:last-child {
